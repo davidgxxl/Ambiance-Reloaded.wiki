@@ -12,7 +12,7 @@ Now use Unity-Tweak tool or Ubuntu Tweak tool for apply changes.
 
 ## Here some screenshots...!
 
-### ## Before
+### Before
 
 ![](https://github.com/davidgxxl/Ambiance-Reloaded/blob/master/screenshots/before.png)
 
